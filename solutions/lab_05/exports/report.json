@@ -1,0 +1,48 @@
+[
+    {
+        "full_name": "Анна",
+        "attempts": 1,
+        "best_score": 85,
+        "average_score": 85.0,
+        "completed": 1,
+        "total_labs": 2,
+        "missing_labs": [
+            "lab_02"
+        ]
+    },
+    {
+        "full_name": "Иван Иванов",
+        "attempts": 1,
+        "best_score": 90.0,
+        "average_score": 90.0,
+        "completed": 1,
+        "total_labs": 2,
+        "missing_labs": [
+            "lab_01"
+        ]
+    },
+    {
+        "full_name": "Пётр Иванов",
+        "attempts": 1,
+        "best_score": 85.0,
+        "average_score": 85.0,
+        "completed": 0,
+        "total_labs": 2,
+        "missing_labs": [
+            "lab_01",
+            "lab_02"
+        ]
+    },
+    {
+        "full_name": "Мария Смирнова",
+        "attempts": 1,
+        "best_score": 90.0,
+        "average_score": 90.0,
+        "completed": 0,
+        "total_labs": 2,
+        "missing_labs": [
+            "lab_01",
+            "lab_02"
+        ]
+    }
+]

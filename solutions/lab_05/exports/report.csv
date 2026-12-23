@@ -1,0 +1,5 @@
+full_name,attempts,best_score,average_score,completed,total_labs,missing_labs
+Анна,1,85,85.0,1,2,lab_02
+Иван Иванов,1,90.0,90.0,1,2,lab_01
+Пётр Иванов,1,85.0,85.0,0,2,"lab_01, lab_02"
+Мария Смирнова,1,90.0,90.0,0,2,"lab_01, lab_02"
